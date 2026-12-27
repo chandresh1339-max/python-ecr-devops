@@ -1,0 +1,4063 @@
+[2026-12-27 09:26:58Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-12-27 09:26:58Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:58Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:58Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.credentials'
+[2026-12-27 09:26:58Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:58Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:58Z INFO HostContext] Well known config file 'Runner': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.runner'
+[2026-12-27 09:26:58Z INFO Worker] Version: 2.338.2
+[2026-12-27 09:26:58Z INFO Worker] Commit: d1eb12d4b115c301201de27d667284e1a80f2ab5
+[2026-12-27 09:26:58Z INFO Worker] Culture: en-IN
+[2026-12-27 09:26:58Z INFO Worker] UI Culture: en-US
+[2026-12-27 09:26:58Z INFO Worker] Waiting to receive the job message from the channel.
+[2026-12-27 09:26:58Z INFO ProcessChannel] Receiving message of length 26567, with hash '93cd6c35aabeb0f5c051c739dd192ce1dbc75c92becd74b5885430dd66a675b6'
+[2026-12-27 09:26:58Z INFO Worker] Message received.
+[2026-12-27 09:26:59Z INFO Worker] Job message:
+ {
+  "environmentVariables": [
+    {
+      "type": 2,
+      "file": 1,
+      "line": 21,
+      "col": 7,
+      "map": [
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 21,
+            "col": 7,
+            "lit": "AWS_ACCESS_KEY_ID"
+          },
+          "value": {
+            "type": 0,
+            "file": 1,
+            "line": 21,
+            "col": 26,
+            "lit": "test"
+          }
+        },
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 22,
+            "col": 7,
+            "lit": "AWS_SECRET_ACCESS_KEY"
+          },
+          "value": {
+            "type": 0,
+            "file": 1,
+            "line": 22,
+            "col": 30,
+            "lit": "test"
+          }
+        },
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 23,
+            "col": 7,
+            "lit": "AWS_DEFAULT_REGION"
+          },
+          "value": {
+            "type": 0,
+            "file": 1,
+            "line": 23,
+            "col": 27,
+            "lit": "us-east-1"
+          }
+        },
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 24,
+            "col": 7,
+            "lit": "AWS_REGION"
+          },
+          "value": {
+            "type": 0,
+            "file": 1,
+            "line": 24,
+            "col": 19,
+            "lit": "us-east-1"
+          }
+        },
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 25,
+            "col": 7,
+            "lit": "AWS_ENDPOINT_URL"
+          },
+          "value": {
+            "type": 0,
+            "file": 1,
+            "line": 25,
+            "col": 25,
+            "lit": "http://localhost:4566"
+          }
+        },
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 26,
+            "col": 7,
+            "lit": "ECR_REPOSITORY"
+          },
+          "value": {
+            "type": 0,
+            "file": 1,
+            "line": 26,
+            "col": 23,
+            "lit": "python-ecr-devops"
+          }
+        },
+        {
+          "key": {
+            "type": 0,
+            "file": 1,
+            "line": 27,
+            "col": 7,
+            "lit": "IMAGE_TAG"
+          },
+          "value": {
+            "type": 3,
+            "file": 1,
+            "line": 27,
+            "col": 18,
+            "expr": "github.sha"
+          }
+        }
+      ]
+    }
+  ],
+  "fileTable": [
+    ".github/workflows/ecr-deploy.yml"
+  ],
+  "mask": [
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    }
+  ],
+  "steps": [
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/checkout",
+        "ref": "v4",
+        "repositoryType": "GitHub"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 30,
+        "col": 15,
+        "lit": "Checkout source code"
+      },
+      "contextName": "__actions_checkout",
+      "condition": "success()",
+      "id": "a0650d38-219d-4e59-a5d8-dac8856c047c",
+      "name": "__actions_checkout"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 33,
+        "col": 15,
+        "lit": "Verify local environment"
+      },
+      "contextName": "__run",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 35,
+              "col": 14,
+              "lit": "aws --version\ndocker --version\n\n$response = Invoke-WebRequest `\n  -Uri \"$env:AWS_ENDPOINT_URL\" `\n  -Method GET `\n  -UseBasicParsing\n\nWrite-Host \"Floci endpoint is reachable\"\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 34,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "998c57e7-62dc-43d5-92f3-25dc7bc22e4e",
+      "name": "__run"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 46,
+        "col": 15,
+        "lit": "Verify ECR repository"
+      },
+      "contextName": "__run_2",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 48,
+              "col": 14,
+              "lit": "aws ecr describe-repositories `\n  --repository-names $env:ECR_REPOSITORY `\n  --endpoint-url $env:AWS_ENDPOINT_URL\n\nif ($LASTEXITCODE -ne 0) {\n  throw \"ECR repository verification failed\"\n}\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 47,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "96f27c97-47c3-41a2-a5b2-5afe0d30bdd4",
+      "name": "__run_2"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 57,
+        "col": 15,
+        "lit": "Get ECR repository URI"
+      },
+      "contextName": "ecr",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 60,
+              "col": 14,
+              "lit": "$repoUri = aws ecr describe-repositories `\n  --repository-names $env:ECR_REPOSITORY `\n  --query \"repositories[0].repositoryUri\" `\n  --output text `\n  --endpoint-url $env:AWS_ENDPOINT_URL\n\nif ($LASTEXITCODE -ne 0 -or !$repoUri) {\n  throw \"Unable to retrieve ECR repository URI\"\n}\n\n$registry = $repoUri.Split('/')[0]\n\n\"REPOSITORY_URI=$repoUri\" >> $env:GITHUB_ENV\n\"REGISTRY=$registry\" >> $env:GITHUB_ENV\n\nWrite-Host \"Repository URI: $repoUri\"\nWrite-Host \"Registry: $registry\"\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 59,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "aa2a1435-79c2-4a4a-9d06-2682495bdebc",
+      "name": "ecr"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 79,
+        "col": 15,
+        "lit": "Login to Floci ECR"
+      },
+      "contextName": "__run_3",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 81,
+              "col": 14,
+              "lit": "$password = aws ecr get-login-password `\n  --endpoint-url $env:AWS_ENDPOINT_URL\n\nif ($LASTEXITCODE -ne 0 -or !$password) {\n  throw \"Unable to retrieve Floci ECR password\"\n}\n\n$password | docker login `\n  --username AWS `\n  --password-stdin $env:REGISTRY\n\nif ($LASTEXITCODE -ne 0) {\n  throw \"Docker login to Floci ECR failed\"\n}\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 80,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "513307dd-6d1a-4c43-a862-6f35098a5a8f",
+      "name": "__run_3"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 97,
+        "col": 15,
+        "lit": "Build Docker image"
+      },
+      "contextName": "__run_4",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 99,
+              "col": 14,
+              "lit": "$image = \"$($env:REPOSITORY_URI):$($env:IMAGE_TAG)\"\n\ndocker build -t $image .\n\nif ($LASTEXITCODE -ne 0) {\n  throw \"Docker build failed\"\n}\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 98,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "3ed89419-3d09-44bf-9fee-0bf3179f4344",
+      "name": "__run_4"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 108,
+        "col": 15,
+        "lit": "Push Docker image"
+      },
+      "contextName": "__run_5",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 110,
+              "col": 14,
+              "lit": "$image = \"$($env:REPOSITORY_URI):$($env:IMAGE_TAG)\"\n\ndocker push $image\n\nif ($LASTEXITCODE -ne 0) {\n  throw \"Docker push to Floci ECR failed\"\n}\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 109,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "620bc138-4ef9-4199-9e3e-f3d1eee7eb99",
+      "name": "__run_5"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 119,
+        "col": 15,
+        "lit": "Verify uploaded image"
+      },
+      "contextName": "__run_6",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "script",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 121,
+              "col": 14,
+              "lit": "aws ecr describe-images `\n  --repository-name $env:ECR_REPOSITORY `\n  --image-ids imageTag=$env:IMAGE_TAG `\n  --endpoint-url $env:AWS_ENDPOINT_URL\n\nif ($LASTEXITCODE -ne 0) {\n  throw \"Image verification failed\"\n}\n\nWrite-Host \"SUCCESS: Python image uploaded to Floci ECR\"\n"
+            }
+          },
+          {
+            "key": "shell",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 120,
+              "col": 16,
+              "lit": "powershell"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "5994d8a9-1cd2-4d3c-b8e2-9b4d369e1628",
+      "name": "__run_6"
+    }
+  ],
+  "variables": {
+    "Actions.EnableHttpRedirects": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode12Action": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode16Action": {
+      "value": "true"
+    },
+    "DistributedTask.AllowRunnerContainerHooks": {
+      "value": "true"
+    },
+    "DistributedTask.DeprecateStepOutputCommands": {
+      "value": "true"
+    },
+    "DistributedTask.DetailUntarFailure": {
+      "value": "true"
+    },
+    "DistributedTask.EnableCompositeActions": {
+      "value": "true"
+    },
+    "DistributedTask.EnableJobServerQueueTelemetry": {
+      "value": "true"
+    },
+    "DistributedTask.EnhancedAnnotations": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode16": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode20": {
+      "value": "true"
+    },
+    "DistributedTask.LogTemplateErrorsAsDebugMessages": {
+      "value": "true"
+    },
+    "DistributedTask.MarkJobAsFailedOnWorkerCrash": {
+      "value": "true"
+    },
+    "DistributedTask.NewActionMetadata": {
+      "value": "true"
+    },
+    "DistributedTask.UploadStepSummary": {
+      "value": "true"
+    },
+    "DistributedTask.UseActionArchiveCache": {
+      "value": "true"
+    },
+    "DistributedTask.UseWhich2": {
+      "value": "true"
+    },
+    "RunService.FixEmbeddedIssues": {
+      "value": "true"
+    },
+    "actions.runner.requirenode24": {
+      "value": "true"
+    },
+    "actions.runner.usenode24bydefault": {
+      "value": "true"
+    },
+    "actions.runner.warnonnode20": {
+      "value": "true"
+    },
+    "actions_add_check_run_id_to_job_context": {
+      "value": "true"
+    },
+    "actions_batch_action_resolution": {
+      "value": "false"
+    },
+    "actions_cache_mode": {
+      "value": "write"
+    },
+    "actions_container_action_runner_temp": {
+      "value": "true"
+    },
+    "actions_display_helpful_actions_download_errors": {
+      "value": "true"
+    },
+    "actions_runner_allow_artifacts_file": {
+      "value": "true"
+    },
+    "actions_runner_compare_workflow_parser": {
+      "value": "false"
+    },
+    "actions_runner_deprecate_linux_arm32": {
+      "value": "true"
+    },
+    "actions_runner_emit_composite_markers": {
+      "value": "true"
+    },
+    "actions_runner_kill_linux_arm32": {
+      "value": "true"
+    },
+    "actions_runner_node20_removal_date": {
+      "value": "September 23rd, 2026"
+    },
+    "actions_runner_node24_default_date": {
+      "value": "June 16th, 2026"
+    },
+    "actions_self_repository": {
+      "value": "true"
+    },
+    "actions_service_container_command": {
+      "value": "true"
+    },
+    "actions_set_orchestration_id_env_for_actions": {
+      "value": "true"
+    },
+    "actions_skip_retry_complete_job_upon_known_errors": {
+      "value": "true"
+    },
+    "actions_snapshot_preflight_hosted_runner_check": {
+      "value": "false"
+    },
+    "actions_snapshot_preflight_image_gen_pool_check": {
+      "value": "false"
+    },
+    "actions_use_bearer_token_for_codeload": {
+      "value": "false"
+    },
+    "actions_uses_cache_service_v2": {
+      "value": "true"
+    },
+    "github_token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.from_run_service": {
+      "value": "true"
+    },
+    "system.github.job": {
+      "value": "build-and-push"
+    },
+    "system.github.launch_endpoint": {
+      "value": "https://launch.actions.githubusercontent.com"
+    },
+    "system.github.results_endpoint": {
+      "value": "https://results-receiver.actions.githubusercontent.com/"
+    },
+    "system.github.results_upload_with_sdk": {
+      "value": "true"
+    },
+    "system.github.token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.github.token.permissions": {
+      "value": "{\"Contents\":\"read\",\"Metadata\":\"read\"}"
+    },
+    "system.orchestrationId": {
+      "value": "5bd1b77a-595d-4e43-a1a5-cd23e43ebe25.build-and-push.__default"
+    },
+    "system.phaseDisplayName": {
+      "value": "Build and Push to Floci ECR"
+    },
+    "system.runner.brokerwebsocketprobeurl": {
+      "value": "wss://broker.actions.githubusercontent.com/_ws/ping.sock"
+    },
+    "system.runner.lowdiskspacethreshold": {
+      "value": "100"
+    },
+    "system.runnerEnvironment": {
+      "value": "self-hosted"
+    },
+    "system.runnerGroupName": {
+      "value": "Default"
+    }
+  },
+  "messageType": "RunnerJobRequest",
+  "plan": {
+    "scopeIdentifier": "00000000-0000-0000-0000-000000000000",
+    "planType": "actions",
+    "version": 0,
+    "planId": "5bd1b77a-595d-4e43-a1a5-cd23e43ebe25",
+    "planGroup": null,
+    "artifactUri": null,
+    "artifactLocation": null,
+    "definition": null,
+    "owner": null
+  },
+  "timeline": {
+    "id": "5bd1b77a-595d-4e43-a1a5-cd23e43ebe25",
+    "changeId": 0,
+    "location": null
+  },
+  "jobId": "a2147b60-9178-58e1-8065-40bf66889389",
+  "jobDisplayName": "Build and Push to Floci ECR",
+  "jobName": "__default",
+  "requestId": 0,
+  "lockedUntil": "0001-01-01T00:00:00",
+  "resources": {
+    "endpoints": [
+      {
+        "data": {
+          "ServerId": "",
+          "ServerName": "",
+          "CacheServerUrl": "https://artifactcache.actions.githubusercontent.com/xOmb83mepkFzLv2jSP4vT6xFto38uITCBb7VlfAFB9WlrAtMQG/",
+          "FeedStreamUrl": "wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock",
+          "ResultsServiceUrl": "https://results-receiver.actions.githubusercontent.com/",
+          "PipelinesServiceUrl": "https://pipelinesghubeus23.actions.githubusercontent.com/xOmb83mepkFzLv2jSP4vT6xFto38uITCBb7VlfAFB9WlrAtMQG/",
+          "GenerateIdTokenUrl": "",
+          "ConnectivityChecks": "[\"https://broker.actions.githubusercontent.com/health\",\"https://token.actions.githubusercontent.com/ready\",\"https://run.actions.githubusercontent.com/health\"]",
+          "ConnectivityAndDNSChecks": ""
+        },
+        "name": "SystemVssConnection",
+        "url": "https://run-actions-3-azure-eastus.actions.githubusercontent.com/104/",
+        "authorization": {
+          "parameters": {
+            "AccessToken": "***"
+          },
+          "scheme": "OAuth"
+        },
+        "isShared": false,
+        "isReady": true
+      }
+    ]
+  },
+  "contextData": {
+    "github": {
+      "t": 2,
+      "d": [
+        {
+          "k": "ref",
+          "v": "refs/heads/main"
+        },
+        {
+          "k": "sha",
+          "v": "e1aa2a0d34823d02c512e86523e39687d604c627"
+        },
+        {
+          "k": "repository",
+          "v": "chandresh1339-max/python-ecr-devops"
+        },
+        {
+          "k": "repository_owner",
+          "v": "chandresh1339-max"
+        },
+        {
+          "k": "repository_owner_id",
+          "v": "232788761"
+        },
+        {
+          "k": "repositoryUrl",
+          "v": "git://github.com/chandresh1339-max/python-ecr-devops.git"
+        },
+        {
+          "k": "run_id",
+          "v": "52085673266"
+        },
+        {
+          "k": "run_number",
+          "v": "5"
+        },
+        {
+          "k": "retention_days",
+          "v": "90"
+        },
+        {
+          "k": "run_attempt",
+          "v": "1"
+        },
+        {
+          "k": "artifact_cache_size_limit",
+          "v": "10"
+        },
+        {
+          "k": "repository_visibility",
+          "v": "public"
+        },
+        {
+          "k": "actor_id",
+          "v": "232788761"
+        },
+        {
+          "k": "actor",
+          "v": "chandresh1339-max"
+        },
+        {
+          "k": "workflow",
+          "v": "Python ECR CI-CD - Floci Local"
+        },
+        {
+          "k": "head_ref",
+          "v": ""
+        },
+        {
+          "k": "base_ref",
+          "v": ""
+        },
+        {
+          "k": "event_name",
+          "v": "workflow_dispatch"
+        },
+        {
+          "k": "server_url",
+          "v": "https://github.com"
+        },
+        {
+          "k": "api_url",
+          "v": "https://api.github.com"
+        },
+        {
+          "k": "graphql_url",
+          "v": "https://api.github.com/graphql"
+        },
+        {
+          "k": "ref_name",
+          "v": "main"
+        },
+        {
+          "k": "ref_protected",
+          "v": false
+        },
+        {
+          "k": "ref_type",
+          "v": "branch"
+        },
+        {
+          "k": "secret_source",
+          "v": "Actions"
+        },
+        {
+          "k": "event",
+          "v": {
+            "t": 2,
+            "d": [
+              {
+                "k": "inputs",
+                "v": null
+              },
+              {
+                "k": "ref",
+                "v": "refs/heads/main"
+              },
+              {
+                "k": "repository",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "id",
+                      "v": 1513394954.0
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "R_kgDOWjSTCg"
+                    },
+                    {
+                      "k": "name",
+                      "v": "python-ecr-devops"
+                    },
+                    {
+                      "k": "full_name",
+                      "v": "chandresh1339-max/python-ecr-devops"
+                    },
+                    {
+                      "k": "private",
+                      "v": false
+                    },
+                    {
+                      "k": "owner",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "login",
+                            "v": "chandresh1339-max"
+                          },
+                          {
+                            "k": "id",
+                            "v": 232788761.0
+                          },
+                          {
+                            "k": "node_id",
+                            "v": "U_kgDODeATGQ"
+                          },
+                          {
+                            "k": "avatar_url",
+                            "v": "https://avatars.githubusercontent.com/u/232788761?v=4"
+                          },
+                          {
+                            "k": "gravatar_id",
+                            "v": ""
+                          },
+                          {
+                            "k": "url",
+                            "v": "https://api.github.com/users/chandresh1339-max"
+                          },
+                          {
+                            "k": "html_url",
+                            "v": "https://github.com/chandresh1339-max"
+                          },
+                          {
+                            "k": "followers_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/followers"
+                          },
+                          {
+                            "k": "following_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/following{/other_user}"
+                          },
+                          {
+                            "k": "gists_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/gists{/gist_id}"
+                          },
+                          {
+                            "k": "starred_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/starred{/owner}{/repo}"
+                          },
+                          {
+                            "k": "subscriptions_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/subscriptions"
+                          },
+                          {
+                            "k": "organizations_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/orgs"
+                          },
+                          {
+                            "k": "repos_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/repos"
+                          },
+                          {
+                            "k": "events_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/events{/privacy}"
+                          },
+                          {
+                            "k": "received_events_url",
+                            "v": "https://api.github.com/users/chandresh1339-max/received_events"
+                          },
+                          {
+                            "k": "type",
+                            "v": "User"
+                          },
+                          {
+                            "k": "user_view_type",
+                            "v": "public"
+                          },
+                          {
+                            "k": "site_admin",
+                            "v": false
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://github.com/chandresh1339-max/python-ecr-devops"
+                    },
+                    {
+                      "k": "description",
+                      "v": null
+                    },
+                    {
+                      "k": "fork",
+                      "v": false
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops"
+                    },
+                    {
+                      "k": "forks_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/forks"
+                    },
+                    {
+                      "k": "keys_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/keys{/key_id}"
+                    },
+                    {
+                      "k": "collaborators_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/collaborators{/collaborator}"
+                    },
+                    {
+                      "k": "teams_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/teams"
+                    },
+                    {
+                      "k": "hooks_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/hooks"
+                    },
+                    {
+                      "k": "issue_events_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/issues/events{/number}"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/events"
+                    },
+                    {
+                      "k": "assignees_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/assignees{/user}"
+                    },
+                    {
+                      "k": "branches_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/branches{/branch}"
+                    },
+                    {
+                      "k": "tags_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/tags"
+                    },
+                    {
+                      "k": "blobs_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/git/blobs{/sha}"
+                    },
+                    {
+                      "k": "git_tags_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/git/tags{/sha}"
+                    },
+                    {
+                      "k": "git_refs_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/git/refs{/sha}"
+                    },
+                    {
+                      "k": "trees_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/git/trees{/sha}"
+                    },
+                    {
+                      "k": "statuses_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/statuses/{sha}"
+                    },
+                    {
+                      "k": "languages_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/languages"
+                    },
+                    {
+                      "k": "stargazers_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/stargazers"
+                    },
+                    {
+                      "k": "contributors_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/contributors"
+                    },
+                    {
+                      "k": "subscribers_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/subscribers"
+                    },
+                    {
+                      "k": "subscription_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/subscription"
+                    },
+                    {
+                      "k": "commits_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/commits{/sha}"
+                    },
+                    {
+                      "k": "git_commits_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/git/commits{/sha}"
+                    },
+                    {
+                      "k": "comments_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/comments{/number}"
+                    },
+                    {
+                      "k": "issue_comment_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/issues/comments{/number}"
+                    },
+                    {
+                      "k": "contents_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/contents/{+path}"
+                    },
+                    {
+                      "k": "compare_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/compare/{base}...{head}"
+                    },
+                    {
+                      "k": "merges_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/merges"
+                    },
+                    {
+                      "k": "archive_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/{archive_format}{/ref}"
+                    },
+                    {
+                      "k": "downloads_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/downloads"
+                    },
+                    {
+                      "k": "issues_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/issues{/number}"
+                    },
+                    {
+                      "k": "pulls_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/pulls{/number}"
+                    },
+                    {
+                      "k": "milestones_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/milestones{/number}"
+                    },
+                    {
+                      "k": "notifications_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/notifications{?since,all,participating}"
+                    },
+                    {
+                      "k": "labels_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/labels{/name}"
+                    },
+                    {
+                      "k": "releases_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/releases{/id}"
+                    },
+                    {
+                      "k": "deployments_url",
+                      "v": "https://api.github.com/repos/chandresh1339-max/python-ecr-devops/deployments"
+                    },
+                    {
+                      "k": "created_at",
+                      "v": "2026-12-27T06:03:50Z"
+                    },
+                    {
+                      "k": "updated_at",
+                      "v": "2026-12-27T06:05:59Z"
+                    },
+                    {
+                      "k": "pushed_at",
+                      "v": "2026-12-27T09:03:11Z"
+                    },
+                    {
+                      "k": "git_url",
+                      "v": "git://github.com/chandresh1339-max/python-ecr-devops.git"
+                    },
+                    {
+                      "k": "ssh_url",
+                      "v": "git@github.com:chandresh1339-max/python-ecr-devops.git"
+                    },
+                    {
+                      "k": "clone_url",
+                      "v": "https://github.com/chandresh1339-max/python-ecr-devops.git"
+                    },
+                    {
+                      "k": "svn_url",
+                      "v": "https://github.com/chandresh1339-max/python-ecr-devops"
+                    },
+                    {
+                      "k": "homepage",
+                      "v": null
+                    },
+                    {
+                      "k": "size",
+                      "v": 3.0
+                    },
+                    {
+                      "k": "stargazers_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "watchers_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "language",
+                      "v": "Python"
+                    },
+                    {
+                      "k": "has_issues",
+                      "v": true
+                    },
+                    {
+                      "k": "has_projects",
+                      "v": true
+                    },
+                    {
+                      "k": "has_downloads",
+                      "v": false
+                    },
+                    {
+                      "k": "has_wiki",
+                      "v": true
+                    },
+                    {
+                      "k": "has_pages",
+                      "v": false
+                    },
+                    {
+                      "k": "has_discussions",
+                      "v": false
+                    },
+                    {
+                      "k": "forks_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "mirror_url",
+                      "v": null
+                    },
+                    {
+                      "k": "archived",
+                      "v": false
+                    },
+                    {
+                      "k": "disabled",
+                      "v": false
+                    },
+                    {
+                      "k": "open_issues_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "license",
+                      "v": null
+                    },
+                    {
+                      "k": "allow_forking",
+                      "v": true
+                    },
+                    {
+                      "k": "is_template",
+                      "v": false
+                    },
+                    {
+                      "k": "web_commit_signoff_required",
+                      "v": false
+                    },
+                    {
+                      "k": "has_pull_requests",
+                      "v": true
+                    },
+                    {
+                      "k": "pull_request_creation_policy",
+                      "v": "all"
+                    },
+                    {
+                      "k": "topics",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "visibility",
+                      "v": "public"
+                    },
+                    {
+                      "k": "forks",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "open_issues",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "watchers",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "default_branch",
+                      "v": "main"
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "sender",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "login",
+                      "v": "chandresh1339-max"
+                    },
+                    {
+                      "k": "id",
+                      "v": 232788761.0
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "U_kgDODeATGQ"
+                    },
+                    {
+                      "k": "avatar_url",
+                      "v": "https://avatars.githubusercontent.com/u/232788761?v=4"
+                    },
+                    {
+                      "k": "gravatar_id",
+                      "v": ""
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://api.github.com/users/chandresh1339-max"
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://github.com/chandresh1339-max"
+                    },
+                    {
+                      "k": "followers_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/followers"
+                    },
+                    {
+                      "k": "following_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/following{/other_user}"
+                    },
+                    {
+                      "k": "gists_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/gists{/gist_id}"
+                    },
+                    {
+                      "k": "starred_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/starred{/owner}{/repo}"
+                    },
+                    {
+                      "k": "subscriptions_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/subscriptions"
+                    },
+                    {
+                      "k": "organizations_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/orgs"
+                    },
+                    {
+                      "k": "repos_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/repos"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/events{/privacy}"
+                    },
+                    {
+                      "k": "received_events_url",
+                      "v": "https://api.github.com/users/chandresh1339-max/received_events"
+                    },
+                    {
+                      "k": "type",
+                      "v": "User"
+                    },
+                    {
+                      "k": "user_view_type",
+                      "v": "public"
+                    },
+                    {
+                      "k": "site_admin",
+                      "v": false
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "workflow",
+                "v": ".github/workflows/ecr-deploy.yml"
+              }
+            ]
+          }
+        },
+        {
+          "k": "workflow_ref",
+          "v": "chandresh1339-max/python-ecr-devops/.github/workflows/ecr-deploy.yml@refs/heads/main"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "e1aa2a0d34823d02c512e86523e39687d604c627"
+        },
+        {
+          "k": "repository_id",
+          "v": "1513394954"
+        },
+        {
+          "k": "triggering_actor",
+          "v": "chandresh1339-max"
+        }
+      ]
+    },
+    "inputs": {
+      "t": 2
+    },
+    "job": {
+      "t": 2,
+      "d": [
+        {
+          "k": "check_run_id",
+          "v": 161052451151.0
+        },
+        {
+          "k": "workflow_ref",
+          "v": "chandresh1339-max/python-ecr-devops/.github/workflows/ecr-deploy.yml@refs/heads/main"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "e1aa2a0d34823d02c512e86523e39687d604c627"
+        },
+        {
+          "k": "workflow_repository",
+          "v": "chandresh1339-max/python-ecr-devops"
+        },
+        {
+          "k": "workflow_file_path",
+          "v": ".github/workflows/ecr-deploy.yml"
+        }
+      ]
+    },
+    "matrix": null,
+    "needs": {
+      "t": 2
+    },
+    "strategy": {
+      "t": 2,
+      "d": [
+        {
+          "k": "fail-fast",
+          "v": true
+        },
+        {
+          "k": "job-index",
+          "v": 0.0
+        },
+        {
+          "k": "job-total",
+          "v": 1.0
+        },
+        {
+          "k": "max-parallel",
+          "v": 1.0
+        }
+      ]
+    },
+    "vars": {
+      "t": 2
+    }
+  },
+  "billingOwnerId": "U_kgDODeATGQ"
+}
+[2026-12-27 09:26:59Z INFO JobRunner] Job ID a2147b60-9178-58e1-8065-40bf66889389
+[2026-12-27 09:26:59Z INFO ConfigurationStore] currentAssemblyLocation: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin\Runner.Worker.dll
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] binPath: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] RootFolder: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'Runner': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.runner'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] ConfigFilePath: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.runner
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'MigratedRunner': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.runner_migrated'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] MigratedConfigFilePath: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.runner_migrated
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.credentials'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] CredFilePath: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.credentials
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'MigratedCredentials': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.credentials_migrated'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] MigratedCredFilePath: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.credentials_migrated
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'Service': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.service'
+[2026-12-27 09:26:59Z INFO ConfigurationStore] ServiceConfigFilePath: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.service
+[2026-12-27 09:26:59Z INFO ConfigurationStore] Read setting file: 419 chars
+[2026-12-27 09:26:59Z INFO JobRunner] Initializing launch client
+[2026-12-27 09:26:59Z INFO JobServerQueue] Initializing results client
+[2026-12-27 09:26:59Z INFO ResultServer] Creating websocket client ...wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock
+[2026-12-27 09:26:59Z INFO ResultServer] Attempting to start websocket client with delay 00:00:00.
+[2026-12-27 09:26:59Z INFO JobServerQueue] Start process web console line queue.
+[2026-12-27 09:26:59Z INFO JobServerQueue] Start process file upload queue.
+[2026-12-27 09:26:59Z INFO JobServerQueue] Start results file upload queue.
+[2026-12-27 09:26:59Z INFO JobServerQueue] Starting results-based upload queue...
+[2026-12-27 09:26:59Z INFO JobServerQueue] Start process timeline update queue.
+[2026-12-27 09:26:59Z INFO ExecutionContext] Initializing Job context
+[2026-12-27 09:26:59Z INFO ExecutionContext] Initialize GitHub context
+[2026-12-27 09:26:59Z INFO ExecutionContext] Initialize Env context
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:26:59Z INFO JobRunner] Starting the job execution context.
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO JobRunner] Validating directory permissions for: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Tools': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_tool'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:26:59Z INFO JobRunner] Getting job extension.
+[2026-12-27 09:26:59Z INFO JobRunner] Initialize job. Getting all job steps.
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'Credentials': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.credentials'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known config file 'SetupInfo': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\.setup_info'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO PipelineDirectoryManager] Loading tracking config if exists: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_PipelineMapping\chandresh1339-max/python-ecr-devops\PipelineFolder.json
+[2026-12-27 09:26:59Z INFO PipelineDirectoryManager] Updating job run properties.
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO JobExtension] Downloading actions
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:26:59Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:26:59Z INFO Worker] Listening for cancel message from the channel.
+[2026-12-27 09:26:59Z INFO Worker] Waiting for the job to complete or for a cancel message from the channel.
+[2026-12-27 09:26:59Z INFO ResultServer] Successfully started websocket client.
+[2026-12-27 09:26:59Z INFO JobServerQueue] Try to append 1 batches web console lines for record '3f55a940-7787-4de0-a5ae-ff6c62d22052', success rate: 1/1.
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:00Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:00Z INFO ActionManager] Save archive 'https://codeload.github.com/actions/checkout/zip/11d5960a326750d5838078e36cf38b85af677262' into C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions\_temp_28981018-f429-48e3-a505-2e9831c927f2\53a8cd50-abc3-431a-9648-4abcf2a456c0.zip.
+[2026-12-27 09:27:00Z INFO ActionManager] Using Basic token for action archive download.
+[2026-12-27 09:27:00Z INFO JobServerQueue] Job timeline record has been updated for the first time.
+[2026-12-27 09:27:00Z INFO JobServerQueue] Try to append 1 batches web console lines for record '3f55a940-7787-4de0-a5ae-ff6c62d22052', success rate: 1/1.
+[2026-12-27 09:27:00Z INFO ActionManager] Request URL: https://codeload.github.com/actions/checkout/zip/11d5960a326750d5838078e36cf38b85af677262 X-GitHub-Request-Id: C394:1C1160:2C4EC8:6A4DA4:6B30D9E4 Http Status: OK
+[2026-12-27 09:27:03Z INFO ActionManager] Finished getting action repository.
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Load schema file with definitions: [
+  "null",
+  "boolean",
+  "number",
+  "string",
+  "sequence",
+  "mapping",
+  "any",
+  "action-root",
+  "inputs",
+  "input",
+  "outputs",
+  "output-definition",
+  "runs",
+  "container-runs",
+  "container-runs-args",
+  "container-runs-env",
+  "node-runs",
+  "plugin-runs",
+  "composite-runs",
+  "composite-steps",
+  "composite-step",
+  "run-step",
+  "uses-step",
+  "container-runs-context",
+  "output-value",
+  "input-default-context",
+  "non-empty-string",
+  "string-steps-context",
+  "boolean-steps-context",
+  "step-env",
+  "step-if",
+  "step-with"
+]
+[2026-12-27 09:27:03Z INFO ActionManifestManager] Load schema file with definitions: [
+  "null",
+  "boolean",
+  "number",
+  "string",
+  "sequence",
+  "mapping",
+  "any",
+  "action-root",
+  "inputs",
+  "input",
+  "outputs",
+  "output-definition",
+  "runs",
+  "container-runs",
+  "container-runs-args",
+  "container-runs-env",
+  "node-runs",
+  "plugin-runs",
+  "composite-runs",
+  "composite-steps",
+  "composite-step",
+  "run-step",
+  "uses-step",
+  "container-runs-context",
+  "output-value",
+  "input-default-context",
+  "non-empty-string",
+  "string-steps-context",
+  "boolean-steps-context",
+  "step-env",
+  "step-if",
+  "step-with"
+]
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 101,
+          "col": 3,
+          "lit": "allow-unsafe-pr-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 109,
+          "col": 14,
+          "lit": "false"
+        }
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-12-27 09:27:03Z INFO ActionManager] Action node.js file: dist/index.js, no more preparation.
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:03Z INFO ActionManager] Load action that reference repository from 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions\actions\checkout\v4'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 101,
+          "col": 3,
+          "lit": "allow-unsafe-pr-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 109,
+          "col": 14,
+          "lit": "false"
+        }
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-12-27 09:27:03Z INFO ActionManager] Action pre node.js file: N/A.
+[2026-12-27 09:27:03Z INFO ActionManager] Action node.js file: dist/index.js.
+[2026-12-27 09:27:03Z INFO ActionManager] Action post node.js file: dist/index.js.
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO JobExtension] Adding .
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO JobExtension] Total accessible running process: 294.
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO JobExtension] Start checking server connectivity.
+[2026-12-27 09:27:03Z INFO JobExtension] Check server connectivity for https://broker.actions.githubusercontent.com/health.
+[2026-12-27 09:27:03Z INFO JobExtension] Check server connectivity for https://token.actions.githubusercontent.com/ready.
+[2026-12-27 09:27:03Z INFO JobExtension] Check server connectivity for https://run.actions.githubusercontent.com/health.
+[2026-12-27 09:27:03Z INFO JobExtension] Start checking service connectivity in background.
+[2026-12-27 09:27:03Z INFO JobExtension] Start checking runner websocket connectivity in background.
+[2026-12-27 09:27:03Z INFO BrokerServer] Attempting to start runner websocket client.
+[2026-12-27 09:27:03Z INFO JobServerQueue] Try to append 1 batches web console lines for record '3f55a940-7787-4de0-a5ae-ff6c62d22052', success rate: 1/1.
+[2026-12-27 09:27:03Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "setup_job",
+  "type": "runner",
+  "stage": "Pre",
+  "stepId": "3f55a940-7787-4de0-a5ae-ff6c62d22052",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 5,
+  "startTime": "2026-12-27T09:26:59.1581028Z",
+  "finishTime": "2026-12-27T09:27:03.500135Z"
+}.
+[2026-12-27 09:27:03Z INFO JobRunner] Total job steps: 8.
+[2026-12-27 09:27:03Z INFO JobRunner] Run all job steps.
+[2026-12-27 09:27:03Z INFO DapDebugger] DapDebugger initialized
+[2026-12-27 09:27:03Z INFO StepsRunner] Processing step: DisplayName='Checkout source code'
+[2026-12-27 09:27:03Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:03Z INFO StepsRunner] Result: true
+[2026-12-27 09:27:03Z INFO StepsRunner] Starting the step.
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO StepsRunner] Which2: 'chcp'
+[2026-12-27 09:27:03Z INFO StepsRunner] Location: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] Process started with process id 63892, waiting for process exit.
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] Finished process 63892 with exit code 0, and elapsed time 00:00:00.0170154.
+[2026-12-27 09:27:03Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:03Z INFO ActionManager] Load action that reference repository from 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions\actions\checkout\v4'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 101,
+          "col": 3,
+          "lit": "allow-unsafe-pr-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 109,
+          "col": 14,
+          "lit": "false"
+        }
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-12-27 09:27:03Z INFO ActionManager] Action pre node.js file: N/A.
+[2026-12-27 09:27:03Z INFO ActionManager] Action node.js file: dist/index.js.
+[2026-12-27 09:27:03Z INFO ActionManager] Action post node.js file: dist/index.js.
+[2026-12-27 09:27:03Z INFO ExecutionContext] Reserve record order 10 to 18 for post job actions.
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:03Z INFO ExecutionContext] Write event payload to C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:03Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddPathFileCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetEnvFileCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.CreateStepSummaryCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SaveStateFileCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetOutputFileCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.CreateArtifactsFileCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.ArtifactsListFileCommand, Runner.Worker
+[2026-12-27 09:27:03Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_list_a1a11fa7-f07b-4e72-95eb-1b2eb6d79990'
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'repository': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 6,
+  "col": 14,
+  "lit": "chandresh1339-max/python-ecr-devops"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'ref': default value evaluate result: ""
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'token': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 24,
+  "col": 14,
+  "lit": "***"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'ssh-key': default value evaluate result: ""
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'ssh-known-hosts': default value evaluate result: ""
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'ssh-strict': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 47,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'ssh-user': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 51,
+  "col": 14,
+  "lit": "git"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'persist-credentials': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 54,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'path': default value evaluate result: ""
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'clean': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 59,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'filter': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 64,
+  "col": 14,
+  "lit": ""
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 69,
+  "col": 14,
+  "lit": ""
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout-cone-mode': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 73,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'fetch-depth': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 76,
+  "col": 14,
+  "lit": "1"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'fetch-tags': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 79,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'show-progress': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 82,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'lfs': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 85,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'submodules': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 94,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'set-safe-directory': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 97,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'github-server-url': default value evaluate result: ""
+[2026-12-27 09:27:03Z INFO ActionManifestManagerLegacy] Input 'allow-unsafe-pr-checkout': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 109,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:03Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.InternalPluginSetRepoPathCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetEnvCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SetOutputCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.SaveStateCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddPathCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddMaskCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.AddMatcherCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.RemoveMatcherCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.WarningCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.ErrorCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.NoticeCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.DebugCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.GroupCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.EndGroupCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ExtensionManager] Creating instance: GitHub.Runner.Worker.EchoCommandExtension, Runner.Worker
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-27 09:27:03Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:03Z INFO HostContext] Well known directory 'Externals': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\externals'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\externals\node24\bin\node.exe'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Arguments: '"C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions\actions\checkout\v4\dist/index.js"'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\python-ecr-devops\python-ecr-devops'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Encoding web name: utf-8 ; code page: '65001'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:03Z INFO ProcessInvokerWrapper] Process started with process id 41512, waiting for process exit.
+[2026-12-27 09:27:03Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:03Z INFO AddMaskCommandExtension] Add new secret mask with length of 524
+[2026-12-27 09:27:04Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:04Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:04Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_3f55a940-7787-4de0-a5ae-ff6c62d22052.1
+[2026-12-27 09:27:04Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-27 09:27:04Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:04Z ERR  GitHubActionsService] GET request to wss://broker.actions.githubusercontent.com/_ws/ping.sock failed. HTTP Status: SwitchingProtocols
+[2026-12-27 09:27:04Z INFO BrokerServer] Successfully started runner websocket client.
+[2026-12-27 09:27:05Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:05Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:05Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:06Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
+[2026-12-27 09:27:06Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:07Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:08Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:08Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:09Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:09Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] Finished process 41512 with exit code 0, and elapsed time 00:00:06.5136468.
+[2026-12-27 09:27:10Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\step_summary_a1a11fa7-f07b-4e72-95eb-1b2eb6d79990) is empty; skipping attachment upload
+[2026-12-27 09:27:10Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_a1a11fa7-f07b-4e72-95eb-1b2eb6d79990'
+[2026-12-27 09:27:10Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-27 09:27:10Z INFO StepsRunner] Step result: 
+[2026-12-27 09:27:10Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "actions/checkout",
+  "ref": "v4",
+  "type": "node24",
+  "stage": "Main",
+  "stepId": "a0650d38-219d-4e59-a5d8-dac8856c047c",
+  "stepContextName": "__actions_checkout",
+  "hasPreStep": false,
+  "hasPostStep": true,
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 7,
+  "startTime": "2026-12-27T09:27:03.5122459Z",
+  "finishTime": "2026-12-27T09:27:10.1019426Z"
+}.
+[2026-12-27 09:27:10Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-27 09:27:10Z INFO StepsRunner] Current state: job state = ''
+[2026-12-27 09:27:10Z INFO StepsRunner] Processing step: DisplayName='Verify local environment'
+[2026-12-27 09:27:10Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:10Z INFO StepsRunner] Result: true
+[2026-12-27 09:27:10Z INFO StepsRunner] Starting the step.
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:10Z INFO StepsRunner] Which2: 'chcp'
+[2026-12-27 09:27:10Z INFO StepsRunner] Location: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] Process started with process id 36588, waiting for process exit.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] Finished process 36588 with exit code 0, and elapsed time 00:00:00.0138952.
+[2026-12-27 09:27:10Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:10Z INFO ExecutionContext] Write event payload to C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:10Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-27 09:27:10Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_list_c4d81368-f67c-42db-9ed8-ba4b13b8c89a'
+[2026-12-27 09:27:10Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-27 09:27:10Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-27 09:27:10Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:10Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:10Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:10Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:10Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Arguments: '-command ". 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\73678244-cff6-4c4d-99a8-9b0083c1e4e0.ps1'"'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\python-ecr-devops\python-ecr-devops'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:10Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'a0650d38-219d-4e59-a5d8-dac8856c047c', success rate: 1/1.
+[2026-12-27 09:27:10Z INFO JobServerQueue] Try to append 1 batches web console lines for record '998c57e7-62dc-43d5-92f3-25dc7bc22e4e', success rate: 1/1.
+[2026-12-27 09:27:10Z INFO ProcessInvokerWrapper] Process started with process id 72844, waiting for process exit.
+[2026-12-27 09:27:10Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:10Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_a0650d38-219d-4e59-a5d8-dac8856c047c.1
+[2026-12-27 09:27:10Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-27 09:27:10Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
+[2026-12-27 09:27:11Z INFO JobServerQueue] Try to append 1 batches web console lines for record '998c57e7-62dc-43d5-92f3-25dc7bc22e4e', success rate: 1/1.
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] Finished process 72844 with exit code 0, and elapsed time 00:00:01.2736298.
+[2026-12-27 09:27:11Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\step_summary_c4d81368-f67c-42db-9ed8-ba4b13b8c89a) is empty; skipping attachment upload
+[2026-12-27 09:27:11Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_c4d81368-f67c-42db-9ed8-ba4b13b8c89a'
+[2026-12-27 09:27:11Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-27 09:27:11Z INFO StepsRunner] Step result: 
+[2026-12-27 09:27:11Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "powershell",
+  "type": "run",
+  "stage": "Main",
+  "stepId": "998c57e7-62dc-43d5-92f3-25dc7bc22e4e",
+  "stepContextName": "__run",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 2,
+  "startTime": "2026-12-27T09:27:10.1032484Z",
+  "finishTime": "2026-12-27T09:27:11.4129688Z"
+}.
+[2026-12-27 09:27:11Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-27 09:27:11Z INFO StepsRunner] Current state: job state = ''
+[2026-12-27 09:27:11Z INFO StepsRunner] Processing step: DisplayName='Verify ECR repository'
+[2026-12-27 09:27:11Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:11Z INFO StepsRunner] Result: true
+[2026-12-27 09:27:11Z INFO StepsRunner] Starting the step.
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:11Z INFO StepsRunner] Which2: 'chcp'
+[2026-12-27 09:27:11Z INFO StepsRunner] Location: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] Process started with process id 67376, waiting for process exit.
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] Finished process 67376 with exit code 0, and elapsed time 00:00:00.0123966.
+[2026-12-27 09:27:11Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:11Z INFO ExecutionContext] Write event payload to C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:11Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-27 09:27:11Z INFO JobServerQueue] Try to append 1 batches web console lines for record '998c57e7-62dc-43d5-92f3-25dc7bc22e4e', success rate: 1/1.
+[2026-12-27 09:27:11Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_list_debde7b4-8baa-4188-be01-accff67b9219'
+[2026-12-27 09:27:11Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-27 09:27:11Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-27 09:27:11Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:11Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:11Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:11Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:11Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Arguments: '-command ". 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\77d65e4a-67d6-4a23-be42-7b8c3e23c194.ps1'"'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\python-ecr-devops\python-ecr-devops'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:11Z INFO ProcessInvokerWrapper] Process started with process id 40864, waiting for process exit.
+[2026-12-27 09:27:11Z INFO JobServerQueue] Try to append 1 batches web console lines for record '96f27c97-47c3-41a2-a5b2-5afe0d30bdd4', success rate: 1/1.
+[2026-12-27 09:27:12Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:12Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_998c57e7-62dc-43d5-92f3-25dc7bc22e4e.1
+[2026-12-27 09:27:12Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-27 09:27:12Z INFO JobServerQueue] Try to append 1 batches web console lines for record '96f27c97-47c3-41a2-a5b2-5afe0d30bdd4', success rate: 1/1.
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] Finished process 40864 with exit code 0, and elapsed time 00:00:01.4555909.
+[2026-12-27 09:27:12Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\step_summary_debde7b4-8baa-4188-be01-accff67b9219) is empty; skipping attachment upload
+[2026-12-27 09:27:12Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_debde7b4-8baa-4188-be01-accff67b9219'
+[2026-12-27 09:27:12Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-27 09:27:12Z INFO StepsRunner] Step result: 
+[2026-12-27 09:27:12Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "powershell",
+  "type": "run",
+  "stage": "Main",
+  "stepId": "96f27c97-47c3-41a2-a5b2-5afe0d30bdd4",
+  "stepContextName": "__run_2",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 2,
+  "startTime": "2026-12-27T09:27:11.413852Z",
+  "finishTime": "2026-12-27T09:27:12.9005621Z"
+}.
+[2026-12-27 09:27:12Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-27 09:27:12Z INFO StepsRunner] Current state: job state = ''
+[2026-12-27 09:27:12Z INFO StepsRunner] Processing step: DisplayName='Get ECR repository URI'
+[2026-12-27 09:27:12Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:12Z INFO StepsRunner] Result: true
+[2026-12-27 09:27:12Z INFO StepsRunner] Starting the step.
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:12Z INFO StepsRunner] Which2: 'chcp'
+[2026-12-27 09:27:12Z INFO StepsRunner] Location: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] Process started with process id 19504, waiting for process exit.
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] Finished process 19504 with exit code 0, and elapsed time 00:00:00.0119581.
+[2026-12-27 09:27:12Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:12Z INFO ExecutionContext] Write event payload to C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:12Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-27 09:27:12Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_list_21f3a557-ca91-428e-a1ec-4925a3f7dd15'
+[2026-12-27 09:27:12Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-27 09:27:12Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-27 09:27:12Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:12Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:12Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:12Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:12Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Arguments: '-command ". 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\b00d336c-e6c0-4138-b8c5-8953297d2b8f.ps1'"'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\python-ecr-devops\python-ecr-devops'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:12Z INFO ProcessInvokerWrapper] Process started with process id 16872, waiting for process exit.
+[2026-12-27 09:27:12Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'aa2a1435-79c2-4a4a-9d06-2682495bdebc', success rate: 1/1.
+[2026-12-27 09:27:13Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-27 09:27:13Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:13Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:13Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:13Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] Finished process 16872 with exit code 0, and elapsed time 00:00:01.4571030.
+[2026-12-27 09:27:14Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\step_summary_21f3a557-ca91-428e-a1ec-4925a3f7dd15) is empty; skipping attachment upload
+[2026-12-27 09:27:14Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_21f3a557-ca91-428e-a1ec-4925a3f7dd15'
+[2026-12-27 09:27:14Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-27 09:27:14Z INFO StepsRunner] Step result: 
+[2026-12-27 09:27:14Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "powershell",
+  "type": "run",
+  "stage": "Main",
+  "stepId": "aa2a1435-79c2-4a4a-9d06-2682495bdebc",
+  "stepContextName": "ecr",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 2,
+  "startTime": "2026-12-27T09:27:12.9026748Z",
+  "finishTime": "2026-12-27T09:27:14.3907656Z"
+}.
+[2026-12-27 09:27:14Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-27 09:27:14Z INFO StepsRunner] Current state: job state = ''
+[2026-12-27 09:27:14Z INFO StepsRunner] Processing step: DisplayName='Login to Floci ECR'
+[2026-12-27 09:27:14Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:14Z INFO StepsRunner] Result: true
+[2026-12-27 09:27:14Z INFO StepsRunner] Starting the step.
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:14Z INFO StepsRunner] Which2: 'chcp'
+[2026-12-27 09:27:14Z INFO StepsRunner] Location: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] Process started with process id 63776, waiting for process exit.
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] Finished process 63776 with exit code 0, and elapsed time 00:00:00.0110720.
+[2026-12-27 09:27:14Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:14Z INFO ExecutionContext] Write event payload to C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:14Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-27 09:27:14Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_list_f641ce71-9b47-441d-b477-00131ac74be9'
+[2026-12-27 09:27:14Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-27 09:27:14Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-27 09:27:14Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:14Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:14Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:14Z INFO ScriptHandler] Which2: 'powershell'
+[2026-12-27 09:27:14Z INFO ScriptHandler] Location: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Arguments: '-command ". 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\878fe3fa-81a9-448e-99f1-d59d63542ce7.ps1'"'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\python-ecr-devops\python-ecr-devops'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:14Z INFO ProcessInvokerWrapper] Process started with process id 57460, waiting for process exit.
+[2026-12-27 09:27:14Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'aa2a1435-79c2-4a4a-9d06-2682495bdebc', success rate: 1/1.
+[2026-12-27 09:27:14Z INFO JobServerQueue] Try to append 1 batches web console lines for record '513307dd-6d1a-4c43-a862-6f35098a5a8f', success rate: 1/1.
+[2026-12-27 09:27:14Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:14Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_96f27c97-47c3-41a2-a5b2-5afe0d30bdd4.1
+[2026-12-27 09:27:15Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-27 09:27:15Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:15Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_aa2a1435-79c2-4a4a-9d06-2682495bdebc.1
+[2026-12-27 09:27:17Z INFO JobServerQueue] Try to append 1 batches web console lines for record '513307dd-6d1a-4c43-a862-6f35098a5a8f', success rate: 1/1.
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] Finished process 57460 with exit code 1, and elapsed time 00:00:02.6531841.
+[2026-12-27 09:27:17Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\step_summary_f641ce71-9b47-441d-b477-00131ac74be9) is empty; skipping attachment upload
+[2026-12-27 09:27:17Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_f641ce71-9b47-441d-b477-00131ac74be9'
+[2026-12-27 09:27:17Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-27 09:27:17Z INFO StepsRunner] Step result: Failed
+[2026-12-27 09:27:17Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "powershell",
+  "type": "run",
+  "stage": "Main",
+  "stepId": "513307dd-6d1a-4c43-a862-6f35098a5a8f",
+  "stepContextName": "__run_3",
+  "result": "failed",
+  "errorMessages": [
+    "Process completed with exit code 1."
+  ],
+  "executionTimeInSeconds": 3,
+  "startTime": "2026-12-27T09:27:14.3921527Z",
+  "finishTime": "2026-12-27T09:27:17.075844Z"
+}.
+[2026-12-27 09:27:17Z INFO StepsRunner] Update job result with current step result 'Failed'.
+[2026-12-27 09:27:17Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-12-27 09:27:17Z INFO StepsRunner] Processing step: DisplayName='Build Docker image'
+[2026-12-27 09:27:17Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:17Z INFO StepsRunner] Result: false
+[2026-12-27 09:27:17Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-12-27 09:27:17Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-12-27 09:27:17Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-12-27 09:27:17Z INFO StepsRunner] Processing step: DisplayName='Push Docker image'
+[2026-12-27 09:27:17Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:17Z INFO StepsRunner] Result: false
+[2026-12-27 09:27:17Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-12-27 09:27:17Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-12-27 09:27:17Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-12-27 09:27:17Z INFO StepsRunner] Processing step: DisplayName='Verify uploaded image'
+[2026-12-27 09:27:17Z INFO StepsRunner] Evaluating: success()
+[2026-12-27 09:27:17Z INFO StepsRunner] Result: false
+[2026-12-27 09:27:17Z INFO StepsRunner] Skipping step due to condition evaluation.
+[2026-12-27 09:27:17Z INFO StepsRunner] No need for updating job result with current step result 'Skipped'.
+[2026-12-27 09:27:17Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-12-27 09:27:17Z INFO StepsRunner] Processing step: DisplayName='Post Checkout source code'
+[2026-12-27 09:27:17Z INFO StepsRunner] Evaluating: always()
+[2026-12-27 09:27:17Z INFO StepsRunner] Result: true
+[2026-12-27 09:27:17Z INFO StepsRunner] Starting the step.
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:17Z INFO StepsRunner] Which2: 'chcp'
+[2026-12-27 09:27:17Z INFO StepsRunner] Location: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   File name: 'C:\WINDOWS\system32\chcp.COM'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Arguments: '65001'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] Process started with process id 26740, waiting for process exit.
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] Finished process 26740 with exit code 0, and elapsed time 00:00:00.0098786.
+[2026-12-27 09:27:17Z INFO StepsRunner] Successfully returned to code page 65001 (UTF8)
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:17Z INFO ActionManager] Load action that reference repository from 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions\actions\checkout\v4'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Actions': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions'
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Loaded action.yml file: {
+  "name": "Checkout",
+  "description": "Checkout a Git repository at a particular version",
+  "inputs": {
+    "type": 2,
+    "map": [
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 4,
+          "col": 3,
+          "lit": "repository"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 6,
+          "col": 14,
+          "expr": "github.repository"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 7,
+          "col": 3,
+          "lit": "ref"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 12,
+          "col": 3,
+          "lit": "token"
+        },
+        "value": {
+          "type": 3,
+          "file": 2,
+          "line": 24,
+          "col": 14,
+          "expr": "github.token"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 25,
+          "col": 3,
+          "lit": "ssh-key"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 37,
+          "col": 3,
+          "lit": "ssh-known-hosts"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 42,
+          "col": 3,
+          "lit": "ssh-strict"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 47,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 48,
+          "col": 3,
+          "lit": "ssh-user"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 51,
+          "col": 14,
+          "lit": "git"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 52,
+          "col": 3,
+          "lit": "persist-credentials"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 54,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 55,
+          "col": 3,
+          "lit": "path"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 57,
+          "col": 3,
+          "lit": "clean"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 59,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 60,
+          "col": 3,
+          "lit": "filter"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 64,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 65,
+          "col": 3,
+          "lit": "sparse-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 69,
+          "col": 14,
+          "lit": ""
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 70,
+          "col": 3,
+          "lit": "sparse-checkout-cone-mode"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 73,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 74,
+          "col": 3,
+          "lit": "fetch-depth"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 76,
+          "col": 14,
+          "lit": "1"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 77,
+          "col": 3,
+          "lit": "fetch-tags"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 79,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 80,
+          "col": 3,
+          "lit": "show-progress"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 82,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 83,
+          "col": 3,
+          "lit": "lfs"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 85,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 86,
+          "col": 3,
+          "lit": "submodules"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 94,
+          "col": 14,
+          "lit": "false"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 95,
+          "col": 3,
+          "lit": "set-safe-directory"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 97,
+          "col": 14,
+          "lit": "true"
+        }
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 98,
+          "col": 3,
+          "lit": "github-server-url"
+        },
+        "value": ""
+      },
+      {
+        "key": {
+          "type": 0,
+          "file": 2,
+          "line": 101,
+          "col": 3,
+          "lit": "allow-unsafe-pr-checkout"
+        },
+        "value": {
+          "type": 0,
+          "file": 2,
+          "line": 109,
+          "col": 14,
+          "lit": "false"
+        }
+      }
+    ]
+  },
+  "execution": {
+    "executionType": "nodeJS",
+    "hasPre": false,
+    "hasPost": true,
+    "script": "dist/index.js",
+    "pre": null,
+    "post": "dist/index.js",
+    "nodeVersion": "node20",
+    "cleanupCondition": "always()",
+    "initCondition": "always()"
+  },
+  "deprecated": null
+}
+[2026-12-27 09:27:17Z INFO ActionManager] Action pre node.js file: N/A.
+[2026-12-27 09:27:17Z INFO ActionManager] Action node.js file: dist/index.js.
+[2026-12-27 09:27:17Z INFO ActionManager] Action post node.js file: dist/index.js.
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:17Z INFO ExecutionContext] Write event payload to C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_github_workflow\event.json
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Work': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Temp': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp'
+[2026-12-27 09:27:17Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-27 09:27:17Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_list_283ea8c4-9d2e-4505-b655-8859c8d69507'
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'repository': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 6,
+  "col": 14,
+  "lit": "chandresh1339-max/python-ecr-devops"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'ref': default value evaluate result: ""
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'token': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 24,
+  "col": 14,
+  "lit": "***"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'ssh-key': default value evaluate result: ""
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'ssh-known-hosts': default value evaluate result: ""
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'ssh-strict': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 47,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'ssh-user': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 51,
+  "col": 14,
+  "lit": "git"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'persist-credentials': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 54,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'path': default value evaluate result: ""
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'clean': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 59,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'filter': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 64,
+  "col": 14,
+  "lit": ""
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 69,
+  "col": 14,
+  "lit": ""
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'sparse-checkout-cone-mode': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 73,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'fetch-depth': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 76,
+  "col": 14,
+  "lit": "1"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'fetch-tags': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 79,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'show-progress': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 82,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'lfs': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 85,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'submodules': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 94,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'set-safe-directory': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 97,
+  "col": 14,
+  "lit": "true"
+}
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'github-server-url': default value evaluate result: ""
+[2026-12-27 09:27:17Z INFO ActionManifestManagerLegacy] Input 'allow-unsafe-pr-checkout': default value evaluate result: {
+  "type": 0,
+  "file": 2,
+  "line": 109,
+  "col": 14,
+  "lit": "false"
+}
+[2026-12-27 09:27:17Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-27 09:27:17Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:17Z INFO HostContext] Well known directory 'Externals': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\externals'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\externals\node24\bin\node.exe'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Arguments: '"C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_actions\actions\checkout\v4\dist/index.js"'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\python-ecr-devops\python-ecr-devops'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Encoding web name: utf-8 ; code page: '65001'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Persist current code page: 'True'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-27 09:27:17Z INFO ProcessInvokerWrapper] Process started with process id 69440, waiting for process exit.
+[2026-12-27 09:27:17Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-27 09:27:17Z INFO AddMaskCommandExtension] Add new secret mask with length of 32
+[2026-12-27 09:27:17Z INFO JobServerQueue] Try to append 1 batches web console lines for record '513307dd-6d1a-4c43-a862-6f35098a5a8f', success rate: 1/1.
+[2026-12-27 09:27:17Z INFO JobServerQueue] Try to append 1 batches web console lines for record '8e870551-ecf9-40fd-84c8-a2b3770d8be0', success rate: 1/1.
+[2026-12-27 09:27:17Z INFO JobServerQueue] Try to append 1 batches web console lines for record '8e870551-ecf9-40fd-84c8-a2b3770d8be0', success rate: 1/1.
+[2026-12-27 09:27:18Z INFO JobServerQueue] Tried to upload 2 file(s) to results, success rate: 2/2.
+[2026-12-27 09:27:18Z INFO JobServerQueue] Try to append 1 batches web console lines for record '8e870551-ecf9-40fd-84c8-a2b3770d8be0', success rate: 1/1.
+[2026-12-27 09:27:19Z INFO JobServerQueue] Try to append 1 batches web console lines for record '8e870551-ecf9-40fd-84c8-a2b3770d8be0', success rate: 1/1.
+[2026-12-27 09:27:19Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:19Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_513307dd-6d1a-4c43-a862-6f35098a5a8f.1
+[2026-12-27 09:27:19Z INFO JobServerQueue] Try to append 1 batches web console lines for record '8e870551-ecf9-40fd-84c8-a2b3770d8be0', success rate: 1/1.
+[2026-12-27 09:27:20Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:20Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-12-27 09:27:20Z INFO ProcessInvokerWrapper] Finished process 69440 with exit code 0, and elapsed time 00:00:03.1189743.
+[2026-12-27 09:27:20Z INFO CreateStepSummaryCommand] Step Summary file (C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\step_summary_283ea8c4-9d2e-4505-b655-8859c8d69507) is empty; skipping attachment upload
+[2026-12-27 09:27:20Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp\_runner_file_commands\artifacts_283ea8c4-9d2e-4505-b655-8859c8d69507'
+[2026-12-27 09:27:20Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-27 09:27:20Z INFO StepsRunner] Step result: 
+[2026-12-27 09:27:20Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "actions/checkout",
+  "ref": "v4",
+  "type": "node24",
+  "stage": "Post",
+  "stepId": "8e870551-ecf9-40fd-84c8-a2b3770d8be0",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 4,
+  "startTime": "2026-12-27T09:27:17.0805897Z",
+  "finishTime": "2026-12-27T09:27:20.2259865Z"
+}.
+[2026-12-27 09:27:20Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-27 09:27:20Z INFO StepsRunner] Current state: job state = 'Failed'
+[2026-12-27 09:27:20Z INFO JobRunner] Finalize job.
+[2026-12-27 09:27:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:20Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:20Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:20Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:20Z INFO JobExtension] Initialize Env context
+[2026-12-27 09:27:20Z INFO JobExtension] Initialize steps context
+[2026-12-27 09:27:20Z INFO JobExtension] Total accessible running process: 294.
+[2026-12-27 09:27:20Z INFO JobExtension] Wait for all connectivity checks to finish.
+[2026-12-27 09:27:20Z INFO JobExtension] Connectivity check result: {
+  "endpointUrl": "https://broker.actions.githubusercontent.com/health",
+  "endpointIPs": null,
+  "startTime": "2026-12-27T09:27:03.4852164Z",
+  "statusCode": "http_OK",
+  "requestId": "C395:18396F:3E7727A:3F308FD:6B30D9E8",
+  "httpRequestDurationInMs": 777,
+  "dnsResolutionDurationInMs": 0,
+  "dnsError": null
+}
+[2026-12-27 09:27:20Z INFO JobExtension] Connectivity check result: {
+  "endpointUrl": "https://token.actions.githubusercontent.com/ready",
+  "endpointIPs": null,
+  "startTime": "2026-12-27T09:27:03.4859902Z",
+  "statusCode": "http_NoContent",
+  "requestId": "C396:7686:69CAEE2:730D9BA:6B30D9E8",
+  "httpRequestDurationInMs": 1325,
+  "dnsResolutionDurationInMs": 0,
+  "dnsError": null
+}
+[2026-12-27 09:27:20Z INFO JobExtension] Connectivity check result: {
+  "endpointUrl": "https://run.actions.githubusercontent.com/health",
+  "endpointIPs": null,
+  "startTime": "2026-12-27T09:27:03.4861765Z",
+  "statusCode": "http_OK",
+  "requestId": "C397:D687F:2752854:27D5DFE:6B30D9E8",
+  "httpRequestDurationInMs": 690,
+  "dnsResolutionDurationInMs": 0,
+  "dnsError": null
+}
+[2026-12-27 09:27:20Z INFO JobExtension] Runner websocket probe result: {"connected":true,"connectCount":1,"lastCloseReason":"job_completed","totalDurationMs":16753,"errors":[]}
+[2026-12-27 09:27:20Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "complete_job",
+  "type": "runner",
+  "stage": "Post",
+  "stepId": "1b8edfb2-c8bc-43c0-a499-ec8f68f5040c",
+  "result": "succeeded",
+  "errorMessages": [
+    "Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/"
+  ],
+  "executionTimeInSeconds": 1,
+  "startTime": "2026-12-27T09:27:20.2319713Z",
+  "finishTime": "2026-12-27T09:27:20.2500029Z"
+}.
+[2026-12-27 09:27:20Z INFO JobRunner] Job result after all job steps finish: Failed
+[2026-12-27 09:27:20Z INFO JobRunner] Completing the job execution context.
+[2026-12-27 09:27:20Z INFO JobRunner] Shutting down the job server queue.
+[2026-12-27 09:27:20Z INFO JobServerQueue] Fire signal to shutdown all queues.
+[2026-12-27 09:27:20Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
+[2026-12-27 09:27:21Z INFO JobServerQueue] All queue process task stopped.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Try to append 1 batches web console lines for record '1b8edfb2-c8bc-43c0-a499-ec8f68f5040c', success rate: 1/1.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Web console line queue drained.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Uploading 3 files in one shot.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Try to upload 3 log files or attachments, success rate: 3/3.
+[2026-12-27 09:27:21Z INFO JobServerQueue] File upload queue drained.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Starting results-based upload queue...
+[2026-12-27 09:27:21Z INFO JobServerQueue] Uploading 3 file(s) in one shot through results service.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:21Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_8e870551-ecf9-40fd-84c8-a2b3770d8be0.1
+[2026-12-27 09:27:22Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-27 09:27:22Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_1b8edfb2-c8bc-43c0-a499-ec8f68f5040c.1
+[2026-12-27 09:27:22Z INFO JobServerQueue] Got a job log file to send to results service.
+[2026-12-27 09:27:22Z INFO JobServerQueue] Starting upload of job log file to results service ResultsLog, C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\blocks\5bd1b77a-595d-4e43-a1a5-cd23e43ebe25_a2147b60-9178-58e1-8065-40bf66889389.1
+[2026-12-27 09:27:23Z INFO JobServerQueue] Tried to upload 3 file(s) to results, success rate: 3/3.
+[2026-12-27 09:27:23Z INFO JobServerQueue] Results upload queue drained.
+[2026-12-27 09:27:23Z INFO JobServerQueue] Timeline update queue drained.
+[2026-12-27 09:27:23Z INFO JobServerQueue] Disposing job server ...
+[2026-12-27 09:27:23Z INFO JobServerQueue] Disposing results server ...
+[2026-12-27 09:27:23Z INFO JobServerQueue] All queue process tasks have been stopped, and all queues are drained.
+[2026-12-27 09:27:23Z INFO TempDirectoryManager] Cleaning runner temp folder: C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_work\_temp
+[2026-12-27 09:27:24Z INFO HostContext] Well known directory 'Bin': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\bin'
+[2026-12-27 09:27:24Z INFO HostContext] Well known directory 'Root': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner'
+[2026-12-27 09:27:24Z INFO HostContext] Well known directory 'Diag': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag'
+[2026-12-27 09:27:24Z INFO HostContext] Well known config file 'Telemetry': 'C:\Users\chandreshj\AppData\Local\floci\bin\DevOps-Labs\06-Docker-ECR\python-ecr-devops\actions-runner\_diag\.telemetry'
+[2026-12-27 09:27:24Z INFO JobRunner] Raising job completed against run service
+[2026-12-27 09:27:24Z INFO Worker] Job completed.

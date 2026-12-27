@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "chandresh1339-max/python-ecr-devops",
+  "pipelineDirectory": "python-ecr-devops",
+  "workspaceDirectory": "python-ecr-devops\\python-ecr-devops",
+  "repositories": {
+    "chandresh1339-max/python-ecr-devops": {
+      "repositoryPath": "python-ecr-devops\\python-ecr-devops",
+      "lastRunOn": "12/27/2026 14:55:29 +05:30"
+    }
+  },
+  "lastRunOn": "12/27/2026 18:02:34 +05:30"
+}

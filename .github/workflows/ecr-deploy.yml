@@ -68,7 +68,11 @@ jobs:
             throw "Unable to retrieve ECR repository URI"
           }
 
-          $registry = $repoUri.Split('/')[0]
+          # LocalStack returns a hostname that Windows cannot resolve.
+          # Replace the host with localhost:4566 and keep the account/repo path.
+          $repoPath = $repoUri.Substring($repoUri.IndexOf('/') + 1)
+          $localUri = "localhost:4566/$repoPath"
+          $registry = "localhost:4566"
 
           "REPOSITORY_URI=$repoUri" >> $env:GITHUB_ENV
           "REGISTRY=$registry" >> $env:GITHUB_ENV
