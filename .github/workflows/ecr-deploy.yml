@@ -43,29 +43,21 @@ jobs:
 
           Write-Host "Floci endpoint is reachable"
 
-      - name: Create ECR repository if missing
-        shell: powershell
-        run: |
-          aws ecr describe-repositories `
-            --repository-names $env:ECR_REPOSITORY `
-            --endpoint-url $env:AWS_ENDPOINT_URL 2>$null
-
-          if ($LASTEXITCODE -ne 0) {
-            aws ecr create-repository `
-              --repository-name $env:ECR_REPOSITORY `
-              --endpoint-url $env:AWS_ENDPOINT_URL
-
-            if ($LASTEXITCODE -ne 0) {
-              throw "Failed to create ECR repository"
-            }
-          }
-            
       - name: Verify ECR repository
         shell: powershell
         run: |
+          aws ecr create-repository `
+            --repository-name python-ecr-devops `
+            --region us-east-1 `
+            --endpoint-url http://localhost:4566
+
           aws ecr describe-repositories `
-            --repository-names $env:ECR_REPOSITORY `
-            --endpoint-url $env:AWS_ENDPOINT_URL
+            --repository-names python-ecr-devops `
+            --endpoint-url http://localhost:4566
+            
+          # aws ecr describe-repositories `
+          #   --repository-names $env:ECR_REPOSITORY `
+          #   --endpoint-url $env:AWS_ENDPOINT_URL
 
           if ($LASTEXITCODE -ne 0) {
             throw "ECR repository verification failed"
