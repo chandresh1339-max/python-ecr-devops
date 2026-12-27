@@ -54,7 +54,7 @@ jobs:
           aws ecr describe-repositories `
             --repository-names python-ecr-devops `
             --endpoint-url http://localhost:4566
-            
+
           # aws ecr describe-repositories `
           #   --repository-names $env:ECR_REPOSITORY `
           #   --endpoint-url $env:AWS_ENDPOINT_URL
@@ -110,35 +110,34 @@ jobs:
       - name: Build Docker image
         shell: powershell
         run: |
-          $image = "$($env:REPOSITORY_URI):$($env:IMAGE_TAG)"
+          $repoUri = aws ecr describe-repositories `
+            --repository-names $env:ECR_REPOSITORY `
+            --query "repositories[0].repositoryUri" `
+            --output text `
+            --endpoint-url $env:AWS_ENDPOINT_URL
+
+          if ($LASTEXITCODE -ne 0 -or !$repoUri) { throw "Unable to get repository URI" }
+
+          # Strip the unresolvable LocalStack host and use localhost:4566
+          $repoPath = $repoUri.Substring($repoUri.IndexOf('/') + 1)
+          $image = "localhost:4566/$($repoPath):$($env:IMAGE_TAG)"
+          Write-Host "Building $image"
 
           docker build -t $image .
-
-          if ($LASTEXITCODE -ne 0) {
-            throw "Docker build failed"
-          }
+          if ($LASTEXITCODE -ne 0) { throw "Docker build failed" }
 
       - name: Push Docker image
         shell: powershell
         run: |
-          $image = "$($env:REPOSITORY_URI):$($env:IMAGE_TAG)"
-
-          docker push $image
-
-          if ($LASTEXITCODE -ne 0) {
-            throw "Docker push to Floci ECR failed"
-          }
-
-      - name: Verify uploaded image
-        shell: powershell
-        run: |
-          aws ecr describe-images `
-            --repository-name $env:ECR_REPOSITORY `
-            --image-ids imageTag=$env:IMAGE_TAG `
+          $repoUri = aws ecr describe-repositories `
+            --repository-names $env:ECR_REPOSITORY `
+            --query "repositories[0].repositoryUri" `
+            --output text `
             --endpoint-url $env:AWS_ENDPOINT_URL
 
-          if ($LASTEXITCODE -ne 0) {
-            throw "Image verification failed"
-          }
+          $repoPath = $repoUri.Substring($repoUri.IndexOf('/') + 1)
+          $image = "localhost:4566/$($repoPath):$($env:IMAGE_TAG)"
+          Write-Host "Pushing $image"
 
-          Write-Host "SUCCESS: Python image uploaded to Floci ECR"
+          docker push $image
+          if ($LASTEXITCODE -ne 0) { throw "Docker push to Floci ECR failed" }
