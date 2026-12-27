@@ -1,45 +1,131 @@
-name: Python ECR CI-CD
+
+name: Python ECR CI-CD - Floci Local
 
 on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 permissions:
   contents: read
-  id-token: write
 
 jobs:
   build-and-push:
-    name: Build and Push to ECR
-    runs-on: ubuntu-latest
+    name: Build and Push to Floci ECR
+
+    # Requires a Windows self-hosted GitHub runner
+    runs-on: [self-hosted, windows, x64]
+
+    env:
+      AWS_ACCESS_KEY_ID: test
+      AWS_SECRET_ACCESS_KEY: test
+      AWS_DEFAULT_REGION: us-east-1
+      AWS_REGION: us-east-1
+      AWS_ENDPOINT_URL: http://localhost:4566
+      ECR_REPOSITORY: python-ecr-devops
+      IMAGE_TAG: ${{ github.sha }}
 
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
 
-      - name: Configure AWS credentials
-        uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
-          aws-region: ${{ vars.AWS_REGION }}
+      - name: Verify local environment
+        shell: powershell
+        run: |
+          aws --version
+          docker --version
 
-      - name: Login to Amazon ECR
-        id: login-ecr
-        uses: aws-actions/amazon-ecr-login@v2
+          $response = Invoke-WebRequest `
+            -Uri "$env:AWS_ENDPOINT_URL" `
+            -Method GET `
+            -UseBasicParsing
+
+          Write-Host "Floci endpoint is reachable"
+
+      - name: Verify ECR repository
+        shell: powershell
+        run: |
+          aws ecr describe-repositories `
+            --repository-names $env:ECR_REPOSITORY `
+            --endpoint-url $env:AWS_ENDPOINT_URL
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "ECR repository verification failed"
+          }
+
+      - name: Get ECR repository URI
+        id: ecr
+        shell: powershell
+        run: |
+          $repoUri = aws ecr describe-repositories `
+            --repository-names $env:ECR_REPOSITORY `
+            --query "repositories[0].repositoryUri" `
+            --output text `
+            --endpoint-url $env:AWS_ENDPOINT_URL
+
+          if ($LASTEXITCODE -ne 0 -or !$repoUri) {
+            throw "Unable to retrieve ECR repository URI"
+          }
+
+          $registry = $repoUri.Split('/')[0]
+
+          "REPOSITORY_URI=$repoUri" >> $env:GITHUB_ENV
+          "REGISTRY=$registry" >> $env:GITHUB_ENV
+
+          Write-Host "Repository URI: $repoUri"
+          Write-Host "Registry: $registry"
+
+      - name: Login to Floci ECR
+        shell: powershell
+        run: |
+          $password = aws ecr get-login-password `
+            --endpoint-url $env:AWS_ENDPOINT_URL
+
+          if ($LASTEXITCODE -ne 0 -or !$password) {
+            throw "Unable to retrieve Floci ECR password"
+          }
+
+          $password | docker login `
+            --username AWS `
+            --password-stdin $env:REGISTRY
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Docker login to Floci ECR failed"
+          }
 
       - name: Build Docker image
-        env:
-          REGISTRY: ${{ steps.login-ecr.outputs.registry }}
-          REPOSITORY: ${{ vars.ECR_REPOSITORY }}
-          IMAGE_TAG: ${{ github.sha }}
+        shell: powershell
         run: |
-          docker build -t $REGISTRY/$REPOSITORY:$IMAGE_TAG .
+          $image = "$($env:REPOSITORY_URI):$($env:IMAGE_TAG)"
+
+          docker build -t $image .
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Docker build failed"
+          }
 
       - name: Push Docker image
-        env:
-          REGISTRY: ${{ steps.login-ecr.outputs.registry }}
-          REPOSITORY: ${{ vars.ECR_REPOSITORY }}
-          IMAGE_TAG: ${{ github.sha }}
+        shell: powershell
         run: |
-          docker push $REGISTRY/$REPOSITORY:$IMAGE_TAG
+          $image = "$($env:REPOSITORY_URI):$($env:IMAGE_TAG)"
+
+          docker push $image
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Docker push to Floci ECR failed"
+          }
+
+      - name: Verify uploaded image
+        shell: powershell
+        run: |
+          aws ecr describe-images `
+            --repository-name $env:ECR_REPOSITORY `
+            --image-ids imageTag=$env:IMAGE_TAG `
+            --endpoint-url $env:AWS_ENDPOINT_URL
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Image verification failed"
+          }
+
+          Write-Host "SUCCESS: Python image uploaded to Floci ECR"
