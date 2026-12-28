@@ -52,12 +52,8 @@ jobs:
             --endpoint-url http://localhost:4566
 
           aws ecr describe-repositories `
-            --repository-names python-ecr-devops `
-            --endpoint-url http://localhost:4566
-
-          # aws ecr describe-repositories `
-          #   --repository-names $env:ECR_REPOSITORY `
-          #   --endpoint-url $env:AWS_ENDPOINT_URL
+             --repository-names $env:ECR_REPOSITORY `
+             --endpoint-url $env:AWS_ENDPOINT_URL
 
           if ($LASTEXITCODE -ne 0) {
             throw "ECR repository verification failed"
